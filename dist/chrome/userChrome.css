@@ -93,6 +93,9 @@
   border-radius: 0 !important;
   outline: none !important;
 }
+#browser #tabbrowser-tabbox tabpanels#tabbrowser-tabpanels[splitview] .split-view-panel.deck-selected::after {
+  border-radius: 0 !important;
+}
 #browser #tabbrowser-tabbox tabpanels#tabbrowser-tabpanels[splitview] .split-view-panel split-view-footer {
   border-radius: 0 !important;
 }
@@ -192,6 +195,10 @@ moz-card {
   background-color: var(--focus-outline-color) !important;
 }
 
+#sidebar-splitter:has(+ #tabbrowser-tabbox .browserSidebarContainer.split-view-panel-active.split-view-panel.deck-selected[column="0"]) {
+  border-right-color: var(--focus-outline-color) !important;
+}
+
 #nav-bar {
   position: unset;
 }
@@ -278,7 +285,9 @@ moz-card {
   inset-inline-end: unset !important;
 }
 #TabsToolbar #tabbrowser-tabs tab.tabbrowser-tab[usercontextid] .tab-background .tab-context-line {
-  background: var(--identity-stroke-color) border-box border-box !important;
+  background: var(--identity-color) border-box border-box !important;
+  inset-inline: 0 !important;
+  inset-block-start: 0 !important;
 }
 #TabsToolbar #tabbrowser-tabs tab.tabbrowser-tab .tab-background {
   border-radius: 0 !important;

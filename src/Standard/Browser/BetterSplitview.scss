@@ -12,6 +12,11 @@
       // active
     }
 
+    &.deck-selected::after {
+      // outline: 0px !important;
+      border-radius: 0 !important;
+    }
+
     split-view-footer {
       border-radius: 0 !important;
     }

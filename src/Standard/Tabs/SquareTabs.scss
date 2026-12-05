@@ -112,7 +112,9 @@
       }
 
       &[usercontextid] .tab-background .tab-context-line {
-        background: var(--identity-stroke-color) border-box border-box !important;
+        background: var(--identity-color) border-box border-box !important;
+        inset-inline: 0 !important;
+        inset-block-start: 0 !important;
       }
 
       .tab-background {

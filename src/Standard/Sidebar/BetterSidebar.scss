@@ -67,3 +67,7 @@ moz-card {
     background-color: var(--focus-outline-color) !important;
   }
 }
+
+#sidebar-splitter:has(+ #tabbrowser-tabbox .browserSidebarContainer.split-view-panel-active.split-view-panel.deck-selected[column="0"]) {
+  border-right-color: var(--focus-outline-color) !important;
+}
